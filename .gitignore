@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+*.xcworkspace
+*.xcodeproj
+xcuserdata/
+.build_pkg_root/
+.build_pkg_scripts/
+Installer-Disk/
+MacScreenRecorder.app/
+*.dmg
